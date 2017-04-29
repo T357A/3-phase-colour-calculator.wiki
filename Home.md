@@ -5,4 +5,4 @@ This is my first attempt at coding to help electricians check, calculate or refe
 
 As my knowledge grows, I will make it a looping code until the user has found all the required information that they are looking for.
 
-Any thoughts, comments and or suggestions will always be welcome.
+Any thoughts, comments and or suggestions will always be welcome. If you would like to add to the code, please feel free to.
